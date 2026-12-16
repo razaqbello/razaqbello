@@ -1,16 +1,18 @@
-## Hi there 👋
+# Razaq Bello
 
-<!--
-**razaqbello/razaqbello** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Code Evaluation | Python Software Engineering | LLM Quality Assurance
 
-Here are some ideas to get you started:
+I evaluate LLM-generated code and model responses, and build Python tooling that makes that evaluation repeatable: sandboxed test execution, rubric-based scoring, pairwise ranking, and structured reporting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **pysandbox-eval** - Docker harness for evaluating LLM-generated Python against unit tests and edge cases, with JSON reports
+- **llm-response-evaluator** - Rubric-based scoring, pairwise comparison, hallucination flags, and inter-rater agreement for LLM outputs
+
+## Stack
+Python, Docker, pytest, Claude API, JSON, Git, GoHighLevel CRM automation
+
+## Background
+- AI code and content evaluation: DataAnnotation, Mindrift, Pareto, OneForma
+- M.Sc. Artificial Intelligence in progress, National Open University of Nigeria
+- B.Tech Agricultural Engineering, LAUTECH
+- Based in Oyo, Nigeria
