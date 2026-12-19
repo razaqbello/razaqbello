@@ -1,6 +1,6 @@
 # Razaq Bello
 
-AI Code Evaluation | Python Software Engineering | LLM Quality Assurance
+Software Engineer | AI Agent Evaluation | Python | Docker | pytest | LLM Benchmarking | Quality Assurance
 
 I evaluate LLM-generated code and model responses, and build Python tooling that makes that evaluation repeatable: sandboxed test execution, rubric-based scoring, pairwise ranking, and structured reporting.
 
